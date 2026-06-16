@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Expense Tracker</h1>
+        <form action="submit" class="expense-input" id="expenseInput">
+            <input type="text" id="expenseName" placeholder="Expense name">
+            <input type="number" id="amount" placeholder="Amount">
+            <button id="addButton">Add Expense</button>
+        </form>
+        
+        <h2>Expenses</h2>
+
+        <div class="expense-list" id="expenseList">
+            <!-- this part will be dynamically added  -->
+        </div>
+
+        <p>Total: $<span id="totalAmount"></span></p>
+
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
